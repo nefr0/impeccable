@@ -117,8 +117,6 @@ The skill reads `PRODUCT.md` and `DESIGN.md` from your repo, plus optional surfa
 
 ## License
 
-Apache 2.0. See [LICENSE](LICENSE). Impeccable started from Anthropic's [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) skill.
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
----
-
-Created by [Paul Bakaus](https://www.paulbakaus.com)
+Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License).
